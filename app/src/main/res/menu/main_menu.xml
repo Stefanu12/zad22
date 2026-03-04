@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Opcja 1: Ustawienia (Schowana w trzech kropkach) -->
+    <item
+        android:id="@+id/action_settings"
+        android:title="Ustawienia"
+        app:showAsAction="never" />
+
+    <!-- Opcja 2: Informacje (Schowana) -->
+    <item
+        android:id="@+id/action_info"
+        android:title="Informacje"
+        app:showAsAction="never" />
+
+    <!-- Opcja 3: Zamknij (Schowana) -->
+    <item
+        android:id="@+id/action_exit"
+        android:title="Zamknij"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_favorite"
+        android:title="Ulubione"
+        android:icon="@drawable/vectorassets"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/R"
+        android:title="Czerwony"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/G"
+        android:title="Zielony"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/B"
+        android:title="Niebieski"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/RESET"
+        android:title="Resetuj"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/small"
+        android:title="Mała czcionka"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/mid"
+        android:title="Średnia czcionka"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/big"
+        android:title="Duża czcionka"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/show"
+        android:title="Pokaż obrazek"
+        android:checkable="true"
+        app:showAsAction="never" />
+</menu>
